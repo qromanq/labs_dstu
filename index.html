@@ -58,7 +58,8 @@
     </div>
     
     <div style="padding: 10px; border: 1px solid black; margin: 10px 0;">
-        <strong>Автоустановка всех программ:</strong> Запустить install.bat от имени администратора
+        <strong>Автоустановка всех программ:</strong> Запустить install.bat от имени администратора<br>
+        <strong>После установки:</strong> Использовать python_run.bat и pytest_run.bat для запуска
     </div>
     
     <div class="content">
@@ -158,10 +159,10 @@ def find_unique_numbers(numbers):<br>
                     <div class="command">cd lab2</div>
                     
                     <p><strong>2. Запустить программу:</strong></p>
-                    <div class="command">python unique_numbers.py</div>
+                    <div class="command">python_run.bat unique_numbers.py</div>
                     
                     <p><strong>3. Запустить тесты:</strong></p>
-                    <div class="command">pytest test_unique_numbers.py</div>
+                    <div class="command">pytest_run.bat test_unique_numbers.py -v</div>
                 </div>
             </div>
 
@@ -433,14 +434,11 @@ def test_calculator_divide_by_zero():<br>
                     <p><strong>1. Перейти в папку:</strong></p>
                     <div class="command">cd lab7</div>
                     
-                    <p><strong>2. Установить pytest:</strong></p>
-                    <div class="command">pip install pytest</div>
+                    <p><strong>2. Запустить тесты:</strong></p>
+                    <div class="command">pytest_run.bat test_calculator.py -v</div>
                     
-                    <p><strong>3. Запустить тесты:</strong></p>
-                    <div class="command">pytest test_calculator.py -v</div>
-                    
-                    <p><strong>4. Использовать калькулятор:</strong></p>
-                    <div class="command">python -c "from calculator import add; print(add(2,3))"</div>
+                    <p><strong>3. Использовать калькулятор:</strong></p>
+                    <div class="command">python_run.bat -c "from calculator import add; print(add(2,3))"</div>
                 </div>
             </div>
         </div>
