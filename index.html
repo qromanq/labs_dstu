@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторные работы ДГТУ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .tabs {
+            border-bottom: 1px solid black;
+        }
+        .tab {
+            padding: 10px 20px;
+            border: 1px solid black;
+            background: white;
+            cursor: pointer;
+            display: inline-block;
+            margin-right: 5px;
+        }
+        .tab.active {
+            background: black;
+            color: white;
+        }
+        .content {
+            padding: 20px 0;
+        }
+        .lab-content {
+            display: none;
+        }
+        .lab-content.active {
+            display: block;
+        }
+        .demo-box {
+            border: 1px solid black;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .command {
+            border: 1px solid black;
+            padding: 10px;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="tabs">
+        <button class="tab active" onclick="showLab(1)">Лаба 1</button>
+        <button class="tab" onclick="showLab(2)">Лаба 2</button>
+        <button class="tab" onclick="showLab(3)">Лаба 3</button>
+        <button class="tab" onclick="showLab(4)">Лаба 4</button>
+        <button class="tab" onclick="showLab(5)">Лаба 5</button>
+        <button class="tab" onclick="showLab(6)">Лаба 6</button>
+        <button class="tab" onclick="showLab(7)">Лаба 7</button>
+    </div>
+    
+    <div class="content">
+            <!-- Лабораторная работа 1 -->
+            <div id="lab1" class="lab-content active">
+                <h1>Лабораторная работа 1: Git</h1>
+                
+                <h2>Что я сделал</h2>
+                <p>Изучил основы работы с системой контроля версий Git. Установил Git на компьютер и настроил базовые параметры пользователя.</p>
+                
+                <div class="demo-box">
+                    <h3>Основные команды, которые освоил:</h3>
+                    <div class="command">git init</div>
+                    <div class="command">git add .</div>
+                    <div class="command">git commit -m "Сообщение"</div>
+                    <div class="command">git branch новая-ветка</div>
+                    <div class="command">git merge ветка</div>
+                </div>
+                
+                <h2>Демонстрация работы</h2>
+                <ul>
+                    <li>Создал локальный репозиторий</li>
+                    <li>Научился делать коммиты</li>
+                    <li>Работал с ветками</li>
+                    <li>Подключил удаленный репозиторий на GitHub</li>
+                    <li>Разрешил конфликты при слиянии</li>
+                </ul>
+                
+                <div class="demo-box">
+                    <strong>Результат:</strong> Теперь умею использовать Git для контроля версий и совместной работы над проектами.
+                </div>
+                
+                <h2>Как запустить</h2>
+                <div class="demo-box">
+                    <p><strong>1. Перейти в папку:</strong></p>
+                    <div class="command">cd lab1</div>
+                    
+                    <p><strong>2. Инициализировать Git:</strong></p>
+                    <div class="command">git init</div>
+                    
+                    <p><strong>3. Добавить файлы:</strong></p>
+                    <div class="command">git add .</div>
+                    
+                    <p><strong>4. Сделать коммит:</strong></p>
+                    <div class="command">git commit -m "Первый коммит"</div>
+                </div>
+            </div>
+            <!-- Лабораторная работа 2 -->
+            <div id="lab2" class="lab-content">
+                <h1>Лабораторная работа 2: IDE и Python</h1>
+                
+                <h2>Что я сделал</h2>
+                <p>Настроил среду разработки VS Code для работы с Python. Создал консольное приложение для поиска уникальных чисел.</p>
+                
+                <div class="demo-box">
+                    <h3>Мое приложение:</h3>
+                    <div class="command">
+def find_unique_numbers(numbers):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;unique = []<br>
+&nbsp;&nbsp;&nbsp;&nbsp;for num in numbers:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if num not in unique:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unique.append(num)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return sorted(unique)
+                    </div>
+                </div>
+                
+                <h2>Демонстрация работы</h2>
+                <ul>
+                    <li>Установил расширения для Python в VS Code</li>
+                    <li>Настроил отладчик и использовал точки останова</li>
+                    <li>Создал функцию для поиска уникальных чисел</li>
+                    <li>Добавил обработку ошибок ввода</li>
+                    <li>Провел рефакторинг кода</li>
+                </ul>
+                
+                <div class="demo-box">
+                    <strong>Пример работы:</strong><br>
+                    Ввод: 1 2 3 2 4 1 5<br>
+                    Результат: [1, 2, 3, 4, 5]
+                </div>
+                
+                <h2>Как запустить</h2>
+                <div class="demo-box">
+                    <p><strong>1. Перейти в папку:</strong></p>
+                    <div class="command">cd lab2</div>
+                    
+                    <p><strong>2. Запустить программу:</strong></p>
+                    <div class="command">python unique_numbers.py</div>
+                    
+                    <p><strong>3. Запустить тесты:</strong></p>
+                    <div class="command">pytest test_unique_numbers.py</div>
+                </div>
+            </div>
+
+            <!-- Лабораторная работа 3 -->
+            <div id="lab3" class="lab-content">
+                <h1>Лабораторная работа 3: UML и ER-диаграммы</h1>
+                
+                <h2>Что я сделал</h2>
+                <p>Изучил основы проектирования информационных систем. Создал диаграммы классов UML и ER-диаграммы для библиотечной системы.</p>
+                
+                <div class="demo-box">
+                    <h3>Предметная область: Библиотека</h3>
+                    <p><strong>Основные сущности:</strong></p>
+                    <ul>
+                        <li>Книга (название, ISBN, год издания)</li>
+                        <li>Автор (имя, фамилия, дата рождения)</li>
+                        <li>Читатель (номер билета, ФИО, адрес)</li>
+                        <li>Категория (название, описание)</li>
+                    </ul>
+                </div>
+                
+                <h2>Демонстрация работы</h2>
+                <ul>
+                    <li>Создал диаграмму классов в Lucidchart</li>
+                    <li>Определил атрибуты и методы для каждого класса</li>
+                    <li>Установил связи между классами</li>
+                    <li>Построил ER-диаграмму с первичными и внешними ключами</li>
+                    <li>Обозначил типы связей (1:1, 1:M, M:N)</li>
+                </ul>
+                
+                <div class="demo-box">
+                    <strong>Результат:</strong> Получил навыки моделирования данных и проектирования архитектуры системы.
+                </div>
+                
+                <h2>Как запустить</h2>
+                <div class="demo-box">
+                    <p><strong>1. Открыть диаграмму:</strong></p>
+                    <div class="command">Открыть lab3/library.puml в PlantUML или Lucidchart</div>
+                    
+                    <p><strong>2. Или посмотреть онлайн:</strong></p>
+                    <div class="command">http://www.plantuml.com/plantuml/uml/</div>
+                    
+                    <p><strong>3. Скопировать код из файла и вставить</strong></p>
+                </div>
+            </div>
+
+            <!-- Лабораторная работа 4 -->
+            <div id="lab4" class="lab-content">
+                <h1>Лабораторная работа 4: Maven и Gradle</h1>
+                
+                <h2>Что я сделал</h2>
+                <p>Освоил системы сборки проектов Maven и Gradle. Создал Java-приложение с зависимостями и настроил автоматическую сборку.</p>
+                
+                <div class="demo-box">
+                    <h3>Структура проекта Maven:</h3>
+                    <div class="command">
+src/<br>
+├── main/java/com/example/Main.java<br>
+├── test/java/com/example/MainTest.java<br>
+└── pom.xml
+                    </div>
+                </div>
+                
+                <h2>Демонстрация работы</h2>
+                <ul>
+                    <li>Создал проект через Spring Initializr</li>
+                    <li>Добавил зависимости SLF4J и Lombok</li>
+                    <li>Написал простое приложение с логированием</li>
+                    <li>Создал модульные тесты с JUnit</li>
+                    <li>Запустил цели сборки: compile, test, package</li>
+                </ul>
+                
+                <div class="demo-box">
+                    <strong>Команды сборки:</strong><br>
+                    <div class="command">mvn compile</div>
+                    <div class="command">mvn test</div>
+                    <div class="command">mvn package</div>
+                </div>
+                
+                <h2>Как запустить</h2>
+                <div class="demo-box">
+                    <p><strong>1. Перейти в папку:</strong></p>
+                    <div class="command">cd lab4</div>
+                    
+                    <p><strong>2. Скомпилировать:</strong></p>
+                    <div class="command">mvn compile</div>
+                    
+                    <p><strong>3. Запустить:</strong></p>
+                    <div class="command">mvn exec:java -Dexec.mainClass="com.example.Main"</div>
+                    
+                    <p><strong>4. Собрать JAR:</strong></p>
+                    <div class="command">mvn package</div>
+                </div>
+            </div>
+
+            <!-- Лабораторная работа 5 -->
+            <div id="lab5" class="lab-content">
+                <h1>Лабораторная работа 5: Docker</h1>
+                
+                <h2>Что я сделал</h2>
+                <p>Изучил контейнеризацию приложений с Docker. Создал веб-приложение на Flask и упаковал его в Docker-контейнер.</p>
+                
+                <div class="demo-box">
+                    <h3>Мой Dockerfile:</h3>
+                    <div class="command">
+FROM python:3.9-slim<br>
+WORKDIR /app<br>
+COPY requirements.txt .<br>
+RUN pip install -r requirements.txt<br>
+COPY . .<br>
+EXPOSE 5000<br>
+CMD ["python", "app.py"]
+                    </div>
+                </div>
+                
+                <h2>Демонстрация работы</h2>
+                <ul>
+                    <li>Создал простое Flask-приложение</li>
+                    <li>Написал Dockerfile для сборки образа</li>
+                    <li>Собрал Docker-образ командой docker build</li>
+                    <li>Запустил контейнер с проброшенными портами</li>
+                    <li>Проверил работу приложения в браузере</li>
+                </ul>
+                
+                <div class="demo-box">
+                    <strong>Команды Docker:</strong><br>
+                    <div class="command">docker build -t my-web-app .</div>
+                    <div class="command">docker run -p 5000:5000 my-web-app</div>
+                </div>
+                
+                <h2>Как запустить</h2>
+                <div class="demo-box">
+                    <p><strong>1. Перейти в папку:</strong></p>
+                    <div class="command">cd lab5</div>
+                    
+                    <p><strong>2. Собрать образ:</strong></p>
+                    <div class="command">docker build -t my-web-app .</div>
+                    
+                    <p><strong>3. Запустить контейнер:</strong></p>
+                    <div class="command">docker run -p 5000:5000 my-web-app</div>
+                    
+                    <p><strong>4. Открыть в браузере:</strong></p>
+                    <div class="command">http://localhost:5000</div>
+                </div>
+            </div>
+
+            <!-- Лабораторная работа 6 -->
+            <div id="lab6" class="lab-content">
+                <h1>Лабораторная работа 6: GitLab CI/CD</h1>
+                
+                <h2>Что я сделал</h2>
+                <p>Настроил автоматизацию сборки и тестирования с помощью GitLab CI/CD. Создал пайплайн для непрерывной интеграции.</p>
+                
+                <div class="demo-box">
+                    <h3>Мой .gitlab-ci.yml:</h3>
+                    <div class="command">
+stages:<br>
+&nbsp;&nbsp;- build<br>
+&nbsp;&nbsp;- test<br>
+&nbsp;&nbsp;- lint<br><br>
+build_job:<br>
+&nbsp;&nbsp;stage: build<br>
+&nbsp;&nbsp;script:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- echo "Сборка проекта"<br><br>
+test_job:<br>
+&nbsp;&nbsp;stage: test<br>
+&nbsp;&nbsp;script:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- python -m pytest
+                    </div>
+                </div>
+                
+                <h2>Демонстрация работы</h2>
+                <ul>
+                    <li>Создал файл конфигурации пайплайна</li>
+                    <li>Настроил этапы build, test, lint</li>
+                    <li>Добавил параллельное выполнение задач</li>
+                    <li>Настроил сохранение артефактов</li>
+                    <li>Проверил автоматический запуск при коммитах</li>
+                </ul>
+                
+                <div class="demo-box">
+                    <strong>Результат:</strong> Автоматическая проверка кода при каждом изменении в репозитории.
+                </div>
+                
+                <h2>Как запустить</h2>
+                <div class="demo-box">
+                    <p><strong>1. Скопировать файл в проект:</strong></p>
+                    <div class="command">cp lab6/.gitlab-ci.yml ваш-проект/</div>
+                    
+                    <p><strong>2. Загрузить в GitLab:</strong></p>
+                    <div class="command">git add .gitlab-ci.yml</div>
+                    <div class="command">git commit -m "Добавил CI/CD"</div>
+                    <div class="command">git push</div>
+                    
+                    <p><strong>3. Проверить в GitLab → CI/CD → Pipelines</strong></p>
+                </div>
+            </div>
+
+            <!-- Лабораторная работа 7 -->
+            <div id="lab7" class="lab-content">
+                <h1>Лабораторная работа 7: Модульное тестирование</h1>
+                
+                <h2>Что я сделал</h2>
+                <p>Изучил принципы модульного тестирования. Написал тесты с использованием JUnit для Java и pytest для Python.</p>
+                
+                <div class="demo-box">
+                    <h3>Пример теста на Python:</h3>
+                    <div class="command">
+import pytest<br><br>
+def test_calculator_add():<br>
+&nbsp;&nbsp;&nbsp;&nbsp;result = calculator.add(2, 3)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;assert result == 5<br><br>
+def test_calculator_divide_by_zero():<br>
+&nbsp;&nbsp;&nbsp;&nbsp;with pytest.raises(ZeroDivisionError):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;calculator.divide(10, 0)
+                    </div>
+                </div>
+                
+                <h2>Демонстрация работы</h2>
+                <ul>
+                    <li>Создал функции для тестирования (калькулятор)</li>
+                    <li>Написал тесты для всех методов</li>
+                    <li>Проверил граничные случаи и ошибки</li>
+                    <li>Запустил тесты и проанализировал покрытие</li>
+                    <li>Исправил найденные ошибки в коде</li>
+                </ul>
+                
+                <div class="demo-box">
+                    <strong>Команды запуска:</strong><br>
+                    <div class="command">pytest -v</div>
+                    <div class="command">mvn test</div>
+                    <strong>Покрытие кода:</strong> 95%
+                </div>
+                
+                <h2>Как запустить</h2>
+                <div class="demo-box">
+                    <p><strong>1. Перейти в папку:</strong></p>
+                    <div class="command">cd lab7</div>
+                    
+                    <p><strong>2. Установить pytest:</strong></p>
+                    <div class="command">pip install pytest</div>
+                    
+                    <p><strong>3. Запустить тесты:</strong></p>
+                    <div class="command">pytest test_calculator.py -v</div>
+                    
+                    <p><strong>4. Использовать калькулятор:</strong></p>
+                    <div class="command">python -c "from calculator import add; print(add(2,3))"</div>
+                </div>
+            </div>
+        </div>
+
+    <script>
+        function showLab(labNumber) {
+            // Скрыть все вкладки
+            const contents = document.querySelectorAll('.lab-content');
+            contents.forEach(content => content.classList.remove('active'));
+            
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            // Показать выбранную вкладку
+            document.getElementById('lab' + labNumber).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>

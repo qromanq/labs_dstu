@@ -1,0 +1,24 @@
+@startuml
+class Book {
+  +title: String
+  +isbn: String
+  +year: int
+  +borrow()
+  +return()
+}
+
+class Author {
+  +name: String
+  +surname: String
+  +writeBook()
+}
+
+class Reader {
+  +id: int
+  +name: String
+  +borrowBook()
+}
+
+Book ||--o{ Author
+Reader ||--o{ Book
+@enduml
